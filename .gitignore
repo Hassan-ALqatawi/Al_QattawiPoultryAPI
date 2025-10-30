@@ -1,0 +1,16 @@
+﻿# Ignore secrets and sensitive files
+Al_QattawiPoultryAPI/Secrets/
+*.user
+*.db
+*.sqlite
+*.log
+
+# Build outputs
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.userosscache
+*.sln.docstates
